@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Blog Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      scroll-behavior: smooth;
+    }
+    section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 40px;
+      text-align: center;
+    }
+
+    /* ---------- Navigation ---------- */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255,255,255,0.8);
+      backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 15px;
+      z-index: 1000;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ff6f61;
+    }
+
+    /* ---------- Page 1 (Intro) ---------- */
+    #intro {
+      background: linear-gradient(120deg, #f6d365, #fda085, #fbc2eb, #a6c1ee);
+      color: #222;
+    }
+    #intro img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 5px solid white;
+      box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+    }
+    #intro h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    #intro p {
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+
+    /* ---------- Page 2 (Artwork) ---------- */
+    #artwork {
+      background: url('https://i.ibb.co/2cR3wzj/doodle-bg.png') repeat;
+      background-size: 250px;
+      display: grid;
+      place-items: center;
+      color: #111;
+    }
+    .art-container {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .art-container img {
+      width: 300px;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 15px;
+      border: 5px solid #fff;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .art-container img:hover {
+      transform: scale(1.05) rotate(-2deg);
+    }
+    #artwork h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      background: #fff;
+      padding: 10px 20px;
+      border-radius: 20px;
+    }
+
+    /* ---------- Page 3 (Achievements) ---------- */
+    #achievements {
+      background: repeating-linear-gradient(
+        45deg,
+        #fafafa,
+        #fafafa 20px,
+        #eaeaea 20px,
+        #eaeaea 40px
+      );
+      color: #222;
+      padding: 50px 20px;
+    }
+    .achievements-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+      justify-content: center;
+    }
+    .achievement {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      max-width: 400px;
+      box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+    }
+    .achievement img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    .achievement h3 {
+      margin-bottom: 10px;
+      color: #444;
+    }
+    .achievement p {
+      font-size: 1rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <a href="#intro">Intro</a>
+    <a href="#artwork">Artwork</a>
+    <a href="#achievements">Achievements</a>
+  </nav>
+
+  <!-- Page 1: Intro -->
+  <section id="intro">
+    <img src="IMG_20241229_131030290.jpg" alt="My Picture">
+    <h1>Hi, I'm Ankit mandal </h1>
+    <p>
+      Welcome to my blog! I’m passionate about art, creativity, and storytelling.  
+      Here, I’ll share my artworks, achievements, and the journey I’m on. 🌸✨
+    </p>
+  </section>
+
+  <!-- Page 2: Artwork -->
+  <section id="artwork">
+    <h2>My Top 3 Artworks 🎨</h2>
+    <div class="art-container">
+      <img src="https://i.ibb.co/0fXrYwT/art1.jpg" alt="Art 1">
+      <img src="https://i.ibb.co/4pjGDL5/art2.jpg" alt="Art 2">
+      <img src="https://i.ibb.co/QcYbRvy/art3.jpg" alt="Art 3">
+    </div>
+  </section>
+
+  <!-- Page 3: Achievements -->
+  <section id="achievements">
+    <h2>My Achievements 🏆</h2>
+    <div class="achievements-grid">
+      <div class="achievement">
+        <img src="https://i.ibb.co/BrY0Pj6/ach1.jpg" alt="Achievement 1">
+        <h3>First Achievement</h3>
+        <p>
+          Description of my first big achievement. A proud moment that shaped my journey!
+        </p>
+      </div>
+      <div class="achievement">
+        <img src="https://i.ibb.co/ZVhR8j2/ach2.jpg" alt="Achievement 2">
+        <h3>Second Achievement</h3>
+        <p>
+          Description of my second achievement that shows dedication and hard work.
+        </p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
